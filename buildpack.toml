@@ -19,19 +19,19 @@ api = "0.7"
 
   [[order.group]]
     id = "paketo-community/rustup"
-    version = "1.17.7"
+    version = "1.17.8"
 
   [[order.group]]
     id = "paketo-community/rust-dist"
-    version = "1.51.5"
+    version = "1.51.6"
 
   [[order.group]]
     id = "paketo-buildpacks/syft"
-    version = "2.44.2"
+    version = "2.44.3"
 
   [[order.group]]
     id = "paketo-community/cargo"
-    version = "0.16.6"
+    version = "0.16.7"
 
   [[order.group]]
     id = "paketo-buildpacks/procfile"
