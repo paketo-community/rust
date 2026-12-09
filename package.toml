@@ -15,7 +15,7 @@
   uri = "docker://docker.io/paketobuildpacks/procfile:5.15.10"
 
 [[dependencies]]
-  uri = "docker://docker.io/paketobuildpacks/syft:2.44.3"
+  uri = "docker://docker.io/paketobuildpacks/syft:2.44.4"
 
 [[targets]]
   arch = "amd64"
